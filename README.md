@@ -1556,6 +1556,7 @@ Docs: [Manual — Networking](https://omarchy.org/manual/networking/) · Wi-Fi c
 | List / restore | `omarchy snapshot list` / `restore <id>` → Limine snapshot boot entry |
 | Manual `snapper` | `sudo snapper list` / `sudo snapper create --description "before rice"` |
 | Dotfiles backup | `chezmoi` or `git` your `~/.config` (see community dotfiles list above); or copy `~/.config/hypr`, `waybar`/`shell`, `omarchy` |
+| Encrypted backup & sync | [Omacloud](https://github.com/ferdousbhai/omacloud) 🔓 ([omacloud.computer](https://omacloud.computer)) · MIT-licensed encrypted iCloud alternative on plain `restic` (`omacloud init`, `omacloud restore-machine`): file/dotfiles sync, 30-day versions, machine restore, and remote MCP |
 | Full disk | `dd` / `clonezilla` for offline image; Omarchy's btrfs subvolumes already snapshot-aware |
 
 Docs: [Manual — System snapshots](https://omarchy.org/manual/system-snapshots/) · [Snapper wiki](https://wiki.archlinux.org/title/Snapper)
