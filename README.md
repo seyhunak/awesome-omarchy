@@ -1023,6 +1023,7 @@ Docs: [Gaming manual](https://omarchy.org/manual/gaming/) · [ROG Z13 setup](htt
 | `snapper` + `btrfs` | Snapshots + rollback (ALPM guard in v4) |
 | `wiremix` | PipeWire mixer TUI |
 | `xdg-desktop-portal-hyprland` | Screen/window share picker (Discord/Zoom/OBS) |
+| [For you](https://github.com/ferdousbhai/for-you) 🔓 | Apache-2.0 local AI inbox triage daemon and Quickshell `bar-widget` ([ferdousbhai.com/for-you](https://ferdousbhai.com/for-you)) · filters mail, chats, calendar, and GitHub with a 774 MiB CPU model, queues 1-click actions with undo, and wakes coding agents on real events |
 
 Full package list: `pacman -Q` or [DistroWatch package list](https://distrowatch.com/table-mobile.php?distribution=omarchy&pkglist=true&version=3.8.3) or `~/.local/share/omarchy/default/packages/` in the repo.
 
