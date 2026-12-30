@@ -883,6 +883,12 @@ Set default: `Setup > Default Apps > Agent` or `omarchy agent --help`. Status ba
 
 CLI: `omarchy agent usage` · `omarchy capture qr`
 
+### Community AI tools
+
+| Tool | Install | What it does |
+|---|---|---|
+| [Ghost](https://github.com/ferdousbhai/ghost) 🔓 | `omarchy pkg add ghost` | Apache-2.0 local personal AI assistant ([ferdousbhai.com/ghost](https://ferdousbhai.com/ghost)) · GTK4 `ghost-bar`, `ghost` CLI, and Quickshell `bar-widget`/`service` over local mail, chats, calendar, notes, photos, and files using local Gemma 4 E2B or Claude Code, Codex, and `agy` |
+
 **[⬆ back to top](#table-of-contents)**
 
 ---
